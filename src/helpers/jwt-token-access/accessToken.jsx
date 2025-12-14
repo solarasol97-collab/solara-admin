@@ -1,0 +1,3 @@
+const accessToken =
+  "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTUsImVtYWlsIjoibW9vbWFubUBnbWFpbC5jb20iLCJpYXQiOjE3NTg2NzIyNjgsImV4cCI6MTc1OTI3NzA2OH0.s65zYonyKJobA0K6TKAodnFt7JJwrK_rYa5IglKX-O8"
+export default accessToken
