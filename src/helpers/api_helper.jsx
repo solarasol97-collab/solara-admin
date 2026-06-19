@@ -53,7 +53,7 @@ import accessToken from "./jwt-token-access/accessToken";
 
 // Base URL
 // const API_URL = "http://localhost:3000"; // change for production
-const API_URL = "https://www.solaraordering.com"; 
+const API_URL = "https://solaraordering.com";
 
 const axiosApi = axios.create({
   baseURL: API_URL,
